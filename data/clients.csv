@@ -1,0 +1,25 @@
+client_id,client_name,client_segment,industry,region
+CL001,Northstar Retail,Enterprise,Retail,UK & Ireland
+CL002,Apex Financial,Enterprise,Financial Services,Northern Europe
+CL003,Greenline Logistics,Enterprise,Logistics,Western Europe
+CL004,Brightwell Health,Enterprise,Healthcare,Southern Europe
+CL005,Orion Telecom,Enterprise,Technology,UK & Ireland
+CL006,Harbour Hospitality,Enterprise,Hospitality,Northern Europe
+CL007,Vertex Software,Mid-Market,Education,Western Europe
+CL008,Sterling Education,Mid-Market,Property,Southern Europe
+CL009,Oakbridge Property,Mid-Market,Media,UK & Ireland
+CL010,Nimbus Media,Mid-Market,Manufacturing,Northern Europe
+CL011,Redwood Manufacturing,Mid-Market,Energy,Western Europe
+CL012,BluePeak Energy,Mid-Market,Professional Services,Southern Europe
+CL013,Cedar Legal,Mid-Market,Retail,UK & Ireland
+CL014,Atlas Travel,Mid-Market,Financial Services,Northern Europe
+CL015,Pulse Fitness,Mid-Market,Logistics,Western Europe
+CL016,Crown Foods,SMB,Healthcare,Southern Europe
+CL017,Metro Mobility,SMB,Technology,UK & Ireland
+CL018,Summit Consulting,SMB,Hospitality,Northern Europe
+CL019,Lighthouse Insurance,SMB,Education,Western Europe
+CL020,Nova Commerce,SMB,Property,Southern Europe
+CL021,Riverstone Charity,SMB,Media,UK & Ireland
+CL022,Pioneer Security,SMB,Manufacturing,Northern Europe
+CL023,Evergreen Services,SMB,Energy,Western Europe
+CL024,Quantum Analytics,SMB,Professional Services,Southern Europe

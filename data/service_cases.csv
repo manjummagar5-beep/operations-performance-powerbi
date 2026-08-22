@@ -1,0 +1,521 @@
+case_id,client_id,created_date,resolved_date,issue_category,priority,channel,status,resolution_hours,sla_target_hours,sla_met,satisfaction_score
+CASE-0001,CL013,2026-06-26,2026-06-29,Service Enquiry,Low,Portal,Resolved,75,72,No,3
+CASE-0002,CL004,2026-01-12,2026-01-15,Data Request,Medium,Portal,Resolved,73,48,No,2
+CASE-0003,CL022,2026-04-30,2026-04-30,Account Access,High,Chat,Resolved,7,24,Yes,5
+CASE-0004,CL019,2026-06-12,2026-06-12,Billing Query,Critical,Email,Resolved,8,8,Yes,4
+CASE-0005,CL017,2026-03-02,2026-03-05,Technical Issue,Medium,Chat,Resolved,72,48,No,2
+CASE-0006,CL001,2026-04-02,2026-04-03,Service Enquiry,Low,Phone,Resolved,37,72,Yes,5
+CASE-0007,CL016,2026-01-29,2026-02-01,Billing Query,Low,Chat,Resolved,65,72,Yes,5
+CASE-0008,CL016,2026-02-25,2026-02-26,Account Access,High,Phone,Resolved,16,24,Yes,4
+CASE-0009,CL020,2026-07-17,2026-07-18,Billing Query,Medium,Email,Resolved,32,48,Yes,5
+CASE-0010,CL014,2026-03-11,2026-03-12,Service Enquiry,Low,Chat,Resolved,31,72,Yes,5
+CASE-0011,CL016,2026-01-11,,Account Access,Medium,Email,In Progress,,48,,
+CASE-0012,CL006,2026-02-08,2026-02-10,Implementation Support,High,Email,Resolved,56,24,No,3
+CASE-0013,CL014,2026-02-27,2026-03-01,Account Access,Medium,Phone,Resolved,50,48,No,2
+CASE-0014,CL019,2026-06-16,2026-06-17,Service Enquiry,Medium,Phone,Resolved,34,48,Yes,5
+CASE-0015,CL004,2026-01-23,2026-01-24,Data Request,Low,Phone,Resolved,43,72,Yes,5
+CASE-0016,CL019,2026-04-19,2026-04-19,Technical Issue,Critical,Email,Resolved,8,8,Yes,4
+CASE-0017,CL007,2026-02-28,2026-03-03,Technical Issue,High,Portal,Resolved,69,24,No,3
+CASE-0018,CL002,2026-07-29,,Implementation Support,Medium,Chat,Open,,48,,
+CASE-0019,CL004,2026-06-02,2026-06-06,Billing Query,Medium,Portal,Resolved,88,48,No,3
+CASE-0020,CL005,2026-07-02,2026-07-08,Data Request,Medium,Phone,Resolved,147,48,No,3
+CASE-0021,CL021,2026-03-22,2026-03-23,Billing Query,High,Email,Resolved,40,24,No,3
+CASE-0022,CL018,2026-06-23,2026-06-25,Account Access,Medium,Chat,Resolved,49,48,No,2
+CASE-0023,CL009,2026-07-17,,Technical Issue,Medium,Phone,In Progress,,48,,
+CASE-0024,CL005,2026-06-15,2026-06-16,Service Enquiry,Medium,Chat,Resolved,26,48,Yes,4
+CASE-0025,CL018,2026-05-24,2026-05-25,Technical Issue,Medium,Phone,Resolved,42,48,Yes,5
+CASE-0026,CL024,2026-03-28,2026-03-30,Service Enquiry,Medium,Email,Resolved,53,48,No,2
+CASE-0027,CL002,2026-02-11,2026-02-12,Service Enquiry,High,Email,Resolved,27,24,No,3
+CASE-0028,CL014,2026-02-02,2026-02-09,Data Request,Low,Portal,Resolved,184,72,No,3
+CASE-0029,CL003,2026-02-10,2026-02-12,Billing Query,High,Phone,Resolved,39,24,No,2
+CASE-0030,CL011,2026-07-23,,Implementation Support,High,Phone,In Progress,,24,,
+CASE-0031,CL011,2026-01-10,2026-01-12,Billing Query,Low,Portal,Resolved,53,72,Yes,5
+CASE-0032,CL014,2026-03-15,2026-03-16,Service Enquiry,Medium,Portal,Resolved,20,48,Yes,4
+CASE-0033,CL006,2026-03-11,2026-03-13,Service Enquiry,Medium,Phone,Resolved,39,48,Yes,5
+CASE-0034,CL002,2026-01-04,2026-01-05,Technical Issue,Medium,Chat,Resolved,44,48,Yes,4
+CASE-0035,CL013,2026-02-16,2026-02-17,Billing Query,High,Chat,Resolved,28,24,No,2
+CASE-0036,CL014,2026-05-08,2026-05-09,Technical Issue,High,Email,Resolved,28,24,No,2
+CASE-0037,CL017,2026-04-10,2026-04-14,Data Request,Low,Portal,Resolved,83,72,No,3
+CASE-0038,CL010,2026-01-17,,Implementation Support,Medium,Phone,In Progress,,48,,
+CASE-0039,CL023,2026-05-10,2026-05-11,Account Access,High,Phone,Resolved,28,24,No,3
+CASE-0040,CL007,2026-07-12,2026-07-14,Implementation Support,Low,Phone,Resolved,59,72,Yes,4
+CASE-0041,CL012,2026-04-05,2026-04-06,Service Enquiry,Medium,Email,Resolved,29,48,Yes,5
+CASE-0042,CL024,2026-02-21,2026-02-21,Account Access,High,Portal,Resolved,15,24,Yes,5
+CASE-0043,CL013,2026-01-04,,Technical Issue,Critical,Phone,In Progress,,8,,
+CASE-0044,CL021,2026-07-06,2026-07-09,Data Request,Medium,Chat,Resolved,87,48,No,3
+CASE-0045,CL001,2026-01-02,2026-01-03,Service Enquiry,Medium,Email,Resolved,29,48,Yes,4
+CASE-0046,CL004,2026-01-08,2026-01-09,Account Access,High,Portal,Resolved,25,24,No,3
+CASE-0047,CL013,2026-03-24,2026-03-27,Implementation Support,Medium,Chat,Resolved,75,48,No,3
+CASE-0048,CL013,2026-04-22,,Service Enquiry,High,Portal,Pending Client,,24,,
+CASE-0049,CL016,2026-07-30,,Implementation Support,Medium,Chat,Pending Client,,48,,
+CASE-0050,CL015,2026-01-24,,Service Enquiry,High,Email,In Progress,,24,,
+CASE-0051,CL022,2026-03-22,2026-03-26,Technical Issue,Medium,Phone,Resolved,94,48,No,3
+CASE-0052,CL014,2026-02-17,2026-02-18,Data Request,High,Chat,Resolved,30,24,No,3
+CASE-0053,CL015,2026-06-28,,Technical Issue,Medium,Portal,In Progress,,48,,
+CASE-0054,CL021,2026-05-31,2026-06-02,Account Access,Medium,Portal,Resolved,54,48,No,3
+CASE-0055,CL013,2026-05-24,2026-05-29,Data Request,Low,Email,Resolved,119,72,No,2
+CASE-0056,CL006,2026-03-24,2026-03-27,Service Enquiry,Low,Phone,Resolved,78,72,No,3
+CASE-0057,CL009,2026-04-06,2026-04-10,Implementation Support,Medium,Portal,Resolved,101,48,No,3
+CASE-0058,CL011,2026-04-17,2026-04-18,Account Access,Medium,Phone,Resolved,26,48,Yes,4
+CASE-0059,CL009,2026-06-25,,Implementation Support,Medium,Portal,Open,,48,,
+CASE-0060,CL022,2026-04-21,2026-04-23,Implementation Support,High,Phone,Resolved,50,24,No,3
+CASE-0061,CL020,2026-06-15,2026-06-16,Data Request,Medium,Email,Resolved,26,48,Yes,4
+CASE-0062,CL012,2026-02-10,2026-02-12,Billing Query,Medium,Email,Resolved,57,48,No,3
+CASE-0063,CL001,2026-02-03,2026-02-06,Billing Query,Medium,Chat,Resolved,87,48,No,3
+CASE-0064,CL022,2026-06-02,2026-06-02,Billing Query,Critical,Email,Resolved,4,8,Yes,4
+CASE-0065,CL012,2026-07-08,2026-07-10,Data Request,Medium,Phone,Resolved,45,48,Yes,4
+CASE-0066,CL012,2026-02-16,2026-02-18,Technical Issue,High,Email,Resolved,37,24,No,3
+CASE-0067,CL019,2026-02-27,2026-02-28,Implementation Support,Medium,Phone,Resolved,36,48,Yes,4
+CASE-0068,CL022,2026-05-11,2026-05-12,Billing Query,High,Chat,Resolved,27,24,No,2
+CASE-0069,CL006,2026-02-14,2026-02-16,Account Access,Medium,Phone,Resolved,36,48,Yes,5
+CASE-0070,CL003,2026-03-26,2026-03-30,Technical Issue,Medium,Chat,Resolved,87,48,No,2
+CASE-0071,CL016,2026-04-06,2026-04-07,Billing Query,High,Chat,Resolved,35,24,No,3
+CASE-0072,CL021,2026-02-28,2026-03-02,Implementation Support,Medium,Portal,Resolved,56,48,No,3
+CASE-0073,CL011,2026-04-06,2026-04-08,Service Enquiry,Low,Portal,Resolved,34,72,Yes,4
+CASE-0074,CL022,2026-07-27,,Implementation Support,High,Email,Pending Client,,24,,
+CASE-0075,CL015,2026-03-19,2026-03-22,Technical Issue,Medium,Phone,Resolved,94,48,No,2
+CASE-0076,CL021,2026-04-10,2026-04-11,Billing Query,Medium,Chat,Resolved,29,48,Yes,5
+CASE-0077,CL013,2026-04-05,2026-04-05,Implementation Support,Critical,Email,Resolved,12,8,No,3
+CASE-0078,CL021,2026-02-17,2026-02-21,Technical Issue,Medium,Email,Resolved,92,48,No,3
+CASE-0079,CL019,2026-07-11,2026-07-12,Data Request,High,Portal,Resolved,36,24,No,3
+CASE-0080,CL013,2026-03-07,2026-03-10,Billing Query,Medium,Email,Resolved,79,48,No,3
+CASE-0081,CL003,2026-06-14,2026-06-18,Account Access,Low,Phone,Resolved,108,72,No,3
+CASE-0082,CL012,2026-03-23,2026-03-24,Account Access,High,Chat,Resolved,23,24,Yes,5
+CASE-0083,CL013,2026-01-17,2026-01-18,Implementation Support,High,Email,Resolved,34,24,No,2
+CASE-0084,CL003,2026-03-11,2026-03-15,Technical Issue,Low,Chat,Resolved,84,72,No,3
+CASE-0085,CL022,2026-03-03,2026-03-03,Billing Query,Critical,Chat,Resolved,9,8,No,3
+CASE-0086,CL013,2026-06-13,,Billing Query,Low,Phone,Pending Client,,72,,
+CASE-0087,CL022,2026-03-02,2026-03-03,Service Enquiry,Medium,Portal,Resolved,20,48,Yes,4
+CASE-0088,CL001,2026-05-22,2026-05-24,Technical Issue,High,Chat,Resolved,55,24,No,3
+CASE-0089,CL009,2026-07-17,2026-07-19,Account Access,Low,Chat,Resolved,44,72,Yes,5
+CASE-0090,CL012,2026-07-19,2026-07-20,Data Request,Medium,Chat,Resolved,24,48,Yes,5
+CASE-0091,CL019,2026-05-27,2026-05-29,Billing Query,Medium,Email,Resolved,49,48,No,3
+CASE-0092,CL007,2026-02-04,,Data Request,Medium,Phone,In Progress,,48,,
+CASE-0093,CL011,2026-07-02,2026-07-02,Billing Query,Critical,Phone,Resolved,4,8,Yes,4
+CASE-0094,CL013,2026-04-06,2026-04-06,Account Access,High,Phone,Resolved,7,24,Yes,5
+CASE-0095,CL023,2026-02-20,2026-02-21,Technical Issue,High,Phone,Resolved,28,24,No,3
+CASE-0096,CL014,2026-07-09,2026-07-10,Service Enquiry,High,Email,Resolved,21,24,Yes,4
+CASE-0097,CL021,2026-06-29,2026-07-01,Implementation Support,High,Chat,Resolved,43,24,No,3
+CASE-0098,CL021,2026-05-19,2026-05-21,Service Enquiry,Medium,Portal,Resolved,46,48,Yes,5
+CASE-0099,CL022,2026-04-29,2026-04-30,Service Enquiry,High,Chat,Resolved,26,24,No,3
+CASE-0100,CL007,2026-01-27,2026-01-28,Technical Issue,High,Email,Resolved,30,24,No,3
+CASE-0101,CL023,2026-04-26,2026-04-27,Billing Query,High,Phone,Resolved,33,24,No,2
+CASE-0102,CL004,2026-04-30,,Billing Query,Medium,Chat,Pending Client,,48,,
+CASE-0103,CL018,2026-07-01,2026-07-02,Billing Query,High,Phone,Resolved,33,24,No,3
+CASE-0104,CL016,2026-06-10,2026-06-15,Implementation Support,Low,Phone,Resolved,127,72,No,2
+CASE-0105,CL008,2026-03-01,2026-03-02,Service Enquiry,High,Email,Resolved,42,24,No,3
+CASE-0106,CL003,2026-02-05,2026-02-06,Account Access,Medium,Chat,Resolved,29,48,Yes,5
+CASE-0107,CL022,2026-01-10,2026-01-14,Technical Issue,Medium,Portal,Resolved,99,48,No,3
+CASE-0108,CL024,2026-02-15,2026-02-16,Data Request,Medium,Email,Resolved,23,48,Yes,5
+CASE-0109,CL003,2026-05-29,2026-05-30,Service Enquiry,Medium,Portal,Resolved,43,48,Yes,5
+CASE-0110,CL004,2026-07-26,,Billing Query,Medium,Portal,Pending Client,,48,,
+CASE-0111,CL005,2026-07-26,,Billing Query,Medium,Email,Pending Client,,48,,
+CASE-0112,CL003,2026-06-25,2026-06-27,Implementation Support,High,Portal,Resolved,49,24,No,2
+CASE-0113,CL011,2026-01-01,2026-01-05,Implementation Support,Medium,Portal,Resolved,98,48,No,3
+CASE-0114,CL015,2026-02-09,2026-02-12,Data Request,Medium,Portal,Resolved,72,48,No,3
+CASE-0115,CL009,2026-05-17,2026-05-19,Billing Query,Medium,Phone,Resolved,58,48,No,3
+CASE-0116,CL009,2026-04-01,2026-04-02,Service Enquiry,High,Email,Resolved,15,24,Yes,4
+CASE-0117,CL020,2026-03-31,2026-04-04,Implementation Support,Low,Portal,Resolved,99,72,No,3
+CASE-0118,CL015,2026-01-24,2026-01-26,Technical Issue,Low,Email,Resolved,37,72,Yes,4
+CASE-0119,CL016,2026-06-01,,Technical Issue,High,Chat,Open,,24,,
+CASE-0120,CL008,2026-01-11,2026-01-14,Technical Issue,Medium,Phone,Resolved,61,48,No,3
+CASE-0121,CL021,2026-02-12,2026-02-13,Billing Query,High,Phone,Resolved,27,24,No,3
+CASE-0122,CL008,2026-01-23,2026-01-25,Technical Issue,Medium,Phone,Resolved,51,48,No,3
+CASE-0123,CL004,2026-06-10,2026-06-12,Implementation Support,Medium,Portal,Resolved,54,48,No,2
+CASE-0124,CL019,2026-05-19,2026-05-19,Technical Issue,Critical,Phone,Resolved,15,8,No,2
+CASE-0125,CL009,2026-06-23,2026-06-25,Account Access,Medium,Email,Resolved,59,48,No,3
+CASE-0126,CL012,2026-05-21,2026-05-22,Technical Issue,High,Email,Resolved,33,24,No,3
+CASE-0127,CL005,2026-01-25,2026-01-27,Account Access,Medium,Phone,Resolved,34,48,Yes,4
+CASE-0128,CL005,2026-07-03,2026-07-04,Service Enquiry,Medium,Phone,Resolved,21,48,Yes,4
+CASE-0129,CL021,2026-04-26,2026-04-27,Account Access,Medium,Email,Resolved,22,48,Yes,5
+CASE-0130,CL004,2026-04-07,2026-04-09,Account Access,Low,Chat,Resolved,57,72,Yes,5
+CASE-0131,CL011,2026-03-17,2026-03-18,Data Request,Medium,Email,Resolved,30,48,Yes,4
+CASE-0132,CL010,2026-02-05,2026-02-07,Data Request,Medium,Email,Resolved,44,48,Yes,4
+CASE-0133,CL002,2026-05-25,2026-05-29,Data Request,Low,Email,Resolved,97,72,No,3
+CASE-0134,CL016,2026-05-01,2026-05-04,Data Request,Medium,Phone,Resolved,79,48,No,3
+CASE-0135,CL018,2026-03-18,2026-03-23,Technical Issue,Low,Portal,Resolved,126,72,No,3
+CASE-0136,CL009,2026-05-26,2026-05-27,Service Enquiry,Medium,Portal,Resolved,35,48,Yes,4
+CASE-0137,CL006,2026-03-14,2026-03-21,Implementation Support,Low,Portal,Resolved,165,72,No,3
+CASE-0138,CL008,2026-02-12,2026-02-13,Service Enquiry,High,Phone,Resolved,25,24,No,3
+CASE-0139,CL023,2026-04-26,,Implementation Support,Medium,Email,Pending Client,,48,,
+CASE-0140,CL016,2026-04-19,2026-04-19,Service Enquiry,High,Portal,Resolved,10,24,Yes,4
+CASE-0141,CL019,2026-04-27,2026-04-29,Billing Query,Medium,Phone,Resolved,61,48,No,2
+CASE-0142,CL006,2026-06-18,2026-06-19,Billing Query,Medium,Email,Resolved,28,48,Yes,4
+CASE-0143,CL018,2026-01-06,2026-01-07,Service Enquiry,Medium,Chat,Resolved,19,48,Yes,4
+CASE-0144,CL001,2026-07-13,2026-07-15,Billing Query,Medium,Phone,Resolved,46,48,Yes,5
+CASE-0145,CL012,2026-05-11,2026-05-11,Service Enquiry,High,Email,Resolved,6,24,Yes,5
+CASE-0146,CL017,2026-04-30,2026-05-02,Technical Issue,High,Phone,Resolved,38,24,No,3
+CASE-0147,CL006,2026-07-09,2026-07-11,Data Request,Medium,Phone,Resolved,54,48,No,3
+CASE-0148,CL014,2026-06-30,2026-07-01,Account Access,Medium,Phone,Resolved,31,48,Yes,5
+CASE-0149,CL010,2026-02-24,2026-02-25,Service Enquiry,High,Portal,Resolved,16,24,Yes,5
+CASE-0150,CL014,2026-01-21,2026-01-24,Implementation Support,Medium,Chat,Resolved,79,48,No,3
+CASE-0151,CL018,2026-05-19,2026-05-21,Billing Query,Medium,Portal,Resolved,56,48,No,2
+CASE-0152,CL024,2026-05-31,2026-06-01,Account Access,Medium,Email,Resolved,21,48,Yes,5
+CASE-0153,CL014,2026-01-16,2026-01-19,Technical Issue,Medium,Chat,Resolved,77,48,No,3
+CASE-0154,CL018,2026-01-27,2026-01-31,Billing Query,Low,Phone,Resolved,107,72,No,2
+CASE-0155,CL014,2026-01-28,2026-01-31,Data Request,Low,Portal,Resolved,77,72,No,2
+CASE-0156,CL023,2026-07-04,2026-07-07,Implementation Support,Medium,Email,Resolved,67,48,No,2
+CASE-0157,CL019,2026-01-17,2026-01-20,Technical Issue,Medium,Phone,Resolved,92,48,No,3
+CASE-0158,CL003,2026-06-26,2026-06-28,Service Enquiry,Low,Portal,Resolved,49,72,Yes,4
+CASE-0159,CL023,2026-06-22,,Data Request,Low,Phone,Open,,72,,
+CASE-0160,CL023,2026-02-17,2026-02-18,Service Enquiry,Medium,Phone,Resolved,18,48,Yes,5
+CASE-0161,CL013,2026-06-13,,Implementation Support,Low,Email,Pending Client,,72,,
+CASE-0162,CL009,2026-03-28,2026-03-30,Implementation Support,Medium,Chat,Resolved,45,48,Yes,4
+CASE-0163,CL020,2026-03-29,2026-04-02,Technical Issue,Low,Portal,Resolved,98,72,No,3
+CASE-0164,CL013,2026-02-22,2026-02-24,Implementation Support,Medium,Phone,Resolved,60,48,No,3
+CASE-0165,CL019,2026-05-03,2026-05-06,Billing Query,Low,Email,Resolved,73,72,No,2
+CASE-0166,CL010,2026-03-13,2026-03-17,Implementation Support,Medium,Phone,Resolved,97,48,No,2
+CASE-0167,CL016,2026-03-03,2026-03-05,Data Request,Medium,Chat,Resolved,47,48,Yes,5
+CASE-0168,CL004,2026-03-23,,Service Enquiry,Low,Portal,In Progress,,72,,
+CASE-0169,CL010,2026-06-13,,Implementation Support,High,Portal,Open,,24,,
+CASE-0170,CL021,2026-06-30,2026-07-02,Technical Issue,Medium,Portal,Resolved,63,48,No,3
+CASE-0171,CL024,2026-03-02,2026-03-04,Data Request,Medium,Phone,Resolved,57,48,No,3
+CASE-0172,CL006,2026-03-07,2026-03-12,Implementation Support,Medium,Email,Resolved,119,48,No,2
+CASE-0173,CL023,2026-05-28,2026-05-29,Technical Issue,Medium,Portal,Resolved,26,48,Yes,4
+CASE-0174,CL022,2026-03-07,2026-03-09,Implementation Support,Medium,Phone,Resolved,55,48,No,2
+CASE-0175,CL022,2026-07-15,2026-07-16,Billing Query,Medium,Email,Resolved,28,48,Yes,4
+CASE-0176,CL024,2026-02-19,2026-02-21,Data Request,Medium,Chat,Resolved,47,48,Yes,4
+CASE-0177,CL002,2026-05-27,2026-06-02,Implementation Support,Low,Portal,Resolved,162,72,No,2
+CASE-0178,CL024,2026-06-03,2026-06-05,Billing Query,High,Chat,Resolved,37,24,No,2
+CASE-0179,CL020,2026-05-08,,Account Access,Medium,Chat,In Progress,,48,,
+CASE-0180,CL021,2026-01-19,2026-01-21,Implementation Support,Medium,Chat,Resolved,55,48,No,3
+CASE-0181,CL013,2026-05-15,2026-05-16,Data Request,High,Portal,Resolved,30,24,No,3
+CASE-0182,CL015,2026-07-11,,Data Request,High,Email,In Progress,,24,,
+CASE-0183,CL013,2026-03-18,2026-03-18,Account Access,High,Portal,Resolved,9,24,Yes,5
+CASE-0184,CL014,2026-04-15,2026-04-16,Implementation Support,Medium,Phone,Resolved,33,48,Yes,4
+CASE-0185,CL007,2026-03-31,2026-04-02,Account Access,Low,Chat,Resolved,52,72,Yes,5
+CASE-0186,CL016,2026-02-21,,Implementation Support,Medium,Chat,Open,,48,,
+CASE-0187,CL009,2026-02-09,2026-02-15,Technical Issue,Medium,Phone,Resolved,139,48,No,2
+CASE-0188,CL003,2026-05-02,2026-05-05,Data Request,Medium,Chat,Resolved,86,48,No,3
+CASE-0189,CL021,2026-05-30,2026-06-06,Billing Query,Low,Portal,Resolved,166,72,No,3
+CASE-0190,CL017,2026-05-13,2026-05-15,Billing Query,Low,Email,Resolved,38,72,Yes,4
+CASE-0191,CL009,2026-01-07,2026-01-07,Account Access,Critical,Portal,Resolved,9,8,No,2
+CASE-0192,CL022,2026-07-16,2026-07-18,Account Access,Medium,Phone,Resolved,54,48,No,3
+CASE-0193,CL007,2026-04-25,,Account Access,Medium,Phone,In Progress,,48,,
+CASE-0194,CL004,2026-03-12,2026-03-15,Technical Issue,Medium,Portal,Resolved,86,48,No,3
+CASE-0195,CL016,2026-03-08,2026-03-13,Implementation Support,Low,Portal,Resolved,115,72,No,3
+CASE-0196,CL014,2026-06-19,2026-06-21,Service Enquiry,Medium,Email,Resolved,54,48,No,3
+CASE-0197,CL020,2026-03-21,2026-03-25,Implementation Support,Medium,Email,Resolved,108,48,No,3
+CASE-0198,CL006,2026-04-22,2026-04-23,Technical Issue,High,Chat,Resolved,21,24,Yes,5
+CASE-0199,CL010,2026-04-18,2026-04-18,Technical Issue,High,Chat,Resolved,11,24,Yes,5
+CASE-0200,CL020,2026-02-24,2026-02-26,Data Request,High,Portal,Resolved,43,24,No,3
+CASE-0201,CL003,2026-06-10,2026-06-15,Technical Issue,Low,Chat,Resolved,129,72,No,3
+CASE-0202,CL013,2026-04-13,,Billing Query,Low,Phone,Pending Client,,72,,
+CASE-0203,CL001,2026-03-11,2026-03-14,Technical Issue,Medium,Email,Resolved,78,48,No,3
+CASE-0204,CL019,2026-02-28,,Account Access,Medium,Phone,Pending Client,,48,,
+CASE-0205,CL017,2026-05-04,2026-05-07,Technical Issue,Low,Portal,Resolved,82,72,No,3
+CASE-0206,CL014,2026-01-02,2026-01-05,Implementation Support,Medium,Email,Resolved,75,48,No,3
+CASE-0207,CL005,2026-03-09,2026-03-10,Data Request,Medium,Portal,Resolved,36,48,Yes,5
+CASE-0208,CL022,2026-04-08,2026-04-10,Account Access,Low,Portal,Resolved,62,72,Yes,5
+CASE-0209,CL016,2026-01-11,2026-01-14,Account Access,Low,Chat,Resolved,80,72,No,3
+CASE-0210,CL024,2026-07-23,2026-07-23,Service Enquiry,High,Portal,Resolved,17,24,Yes,4
+CASE-0211,CL013,2026-05-19,2026-05-21,Account Access,Medium,Email,Resolved,48,48,Yes,4
+CASE-0212,CL004,2026-07-06,2026-07-08,Implementation Support,Low,Chat,Resolved,60,72,Yes,5
+CASE-0213,CL021,2026-06-25,,Account Access,High,Phone,Open,,24,,
+CASE-0214,CL015,2026-04-18,2026-04-21,Implementation Support,High,Email,Resolved,60,24,No,3
+CASE-0215,CL022,2026-03-12,2026-03-18,Implementation Support,Low,Email,Resolved,152,72,No,2
+CASE-0216,CL019,2026-03-04,2026-03-04,Technical Issue,Critical,Email,Resolved,13,8,No,3
+CASE-0217,CL023,2026-06-20,2026-06-21,Implementation Support,High,Portal,Resolved,20,24,Yes,5
+CASE-0218,CL002,2026-03-29,2026-03-30,Account Access,Medium,Phone,Resolved,24,48,Yes,5
+CASE-0219,CL012,2026-07-28,,Technical Issue,High,Phone,In Progress,,24,,
+CASE-0220,CL013,2026-02-28,2026-03-02,Implementation Support,Medium,Chat,Resolved,43,48,Yes,4
+CASE-0221,CL002,2026-04-03,2026-04-04,Service Enquiry,Medium,Portal,Resolved,32,48,Yes,5
+CASE-0222,CL012,2026-02-15,2026-02-17,Implementation Support,Medium,Chat,Resolved,50,48,No,3
+CASE-0223,CL009,2026-06-01,2026-06-02,Service Enquiry,High,Phone,Resolved,21,24,Yes,5
+CASE-0224,CL017,2026-02-21,2026-02-25,Technical Issue,Low,Chat,Resolved,103,72,No,2
+CASE-0225,CL011,2026-01-14,2026-01-20,Implementation Support,Low,Portal,Resolved,156,72,No,3
+CASE-0226,CL014,2026-06-08,2026-06-08,Account Access,Critical,Email,Resolved,8,8,Yes,4
+CASE-0227,CL012,2026-01-17,2026-01-17,Account Access,High,Phone,Resolved,9,24,Yes,5
+CASE-0228,CL011,2026-02-04,2026-02-06,Implementation Support,High,Phone,Resolved,52,24,No,3
+CASE-0229,CL019,2026-06-25,,Data Request,Medium,Email,Pending Client,,48,,
+CASE-0230,CL020,2026-03-28,2026-03-30,Billing Query,Medium,Phone,Resolved,68,48,No,3
+CASE-0231,CL001,2026-04-02,2026-04-06,Data Request,Low,Portal,Resolved,115,72,No,2
+CASE-0232,CL016,2026-01-26,2026-01-26,Account Access,Critical,Chat,Resolved,7,8,Yes,4
+CASE-0233,CL003,2026-07-23,2026-07-23,Account Access,Critical,Portal,Resolved,8,8,Yes,5
+CASE-0234,CL004,2026-07-30,,Service Enquiry,Medium,Chat,Pending Client,,48,,
+CASE-0235,CL023,2026-01-31,2026-02-02,Billing Query,Medium,Phone,Resolved,45,48,Yes,5
+CASE-0236,CL023,2026-01-07,2026-01-08,Account Access,Low,Phone,Resolved,43,72,Yes,5
+CASE-0237,CL018,2026-03-15,2026-03-17,Account Access,Medium,Phone,Resolved,51,48,No,3
+CASE-0238,CL009,2026-06-26,2026-06-28,Account Access,Low,Phone,Resolved,44,72,Yes,4
+CASE-0239,CL003,2026-06-16,2026-06-17,Billing Query,Low,Email,Resolved,30,72,Yes,4
+CASE-0240,CL023,2026-03-13,2026-03-14,Implementation Support,Medium,Phone,Resolved,28,48,Yes,5
+CASE-0241,CL009,2026-07-17,2026-07-19,Service Enquiry,Medium,Chat,Resolved,41,48,Yes,4
+CASE-0242,CL009,2026-06-30,2026-07-01,Service Enquiry,High,Chat,Resolved,18,24,Yes,5
+CASE-0243,CL010,2026-05-22,2026-05-25,Implementation Support,Medium,Chat,Resolved,77,48,No,2
+CASE-0244,CL011,2026-03-01,2026-03-03,Data Request,Medium,Chat,Resolved,64,48,No,3
+CASE-0245,CL018,2026-07-01,2026-07-02,Data Request,High,Phone,Resolved,40,24,No,2
+CASE-0246,CL016,2026-02-17,2026-02-19,Billing Query,Medium,Portal,Resolved,53,48,No,3
+CASE-0247,CL012,2026-02-21,2026-02-22,Account Access,High,Portal,Resolved,23,24,Yes,4
+CASE-0248,CL010,2026-04-03,2026-04-09,Implementation Support,Low,Portal,Resolved,150,72,No,2
+CASE-0249,CL015,2026-03-04,2026-03-04,Technical Issue,Critical,Portal,Resolved,4,8,Yes,4
+CASE-0250,CL020,2026-03-02,2026-03-05,Billing Query,Low,Portal,Resolved,79,72,No,2
+CASE-0251,CL008,2026-06-03,2026-06-07,Technical Issue,Medium,Portal,Resolved,97,48,No,2
+CASE-0252,CL010,2026-06-08,2026-06-08,Data Request,Critical,Phone,Resolved,14,8,No,2
+CASE-0253,CL012,2026-03-10,2026-03-12,Implementation Support,High,Email,Resolved,51,24,No,2
+CASE-0254,CL013,2026-02-25,2026-02-26,Service Enquiry,Medium,Portal,Resolved,32,48,Yes,5
+CASE-0255,CL001,2026-03-15,2026-03-18,Data Request,Medium,Email,Resolved,83,48,No,2
+CASE-0256,CL004,2026-01-19,2026-01-20,Billing Query,Medium,Portal,Resolved,20,48,Yes,5
+CASE-0257,CL012,2026-01-15,2026-01-16,Service Enquiry,High,Phone,Resolved,26,24,No,2
+CASE-0258,CL012,2026-03-03,2026-03-04,Technical Issue,High,Portal,Resolved,35,24,No,3
+CASE-0259,CL020,2026-04-09,2026-04-11,Data Request,Medium,Portal,Resolved,49,48,No,3
+CASE-0260,CL023,2026-06-10,2026-06-11,Account Access,Medium,Phone,Resolved,18,48,Yes,5
+CASE-0261,CL007,2026-05-09,2026-05-12,Billing Query,Medium,Email,Resolved,73,48,No,2
+CASE-0262,CL024,2026-04-21,2026-04-27,Technical Issue,Low,Chat,Resolved,145,72,No,2
+CASE-0263,CL015,2026-05-11,2026-05-12,Service Enquiry,Medium,Email,Resolved,41,48,Yes,5
+CASE-0264,CL022,2026-05-22,2026-05-23,Service Enquiry,Medium,Chat,Resolved,34,48,Yes,4
+CASE-0265,CL019,2026-05-04,2026-05-07,Service Enquiry,Low,Portal,Resolved,71,72,Yes,5
+CASE-0266,CL009,2026-01-04,2026-01-04,Billing Query,Critical,Chat,Resolved,12,8,No,3
+CASE-0267,CL003,2026-07-05,2026-07-08,Service Enquiry,Medium,Chat,Resolved,67,48,No,2
+CASE-0268,CL002,2026-04-18,2026-04-20,Billing Query,Low,Phone,Resolved,34,72,Yes,4
+CASE-0269,CL017,2026-04-30,2026-05-01,Billing Query,Medium,Email,Resolved,29,48,Yes,5
+CASE-0270,CL001,2026-01-31,2026-02-03,Implementation Support,Medium,Phone,Resolved,75,48,No,3
+CASE-0271,CL021,2026-04-27,2026-04-30,Technical Issue,Medium,Portal,Resolved,74,48,No,2
+CASE-0272,CL012,2026-05-11,2026-05-15,Technical Issue,Medium,Email,Resolved,92,48,No,3
+CASE-0273,CL020,2026-03-08,2026-03-10,Implementation Support,Medium,Phone,Resolved,70,48,No,3
+CASE-0274,CL016,2026-07-11,2026-07-12,Technical Issue,High,Chat,Resolved,38,24,No,3
+CASE-0275,CL022,2026-05-28,2026-05-29,Technical Issue,Medium,Chat,Resolved,40,48,Yes,5
+CASE-0276,CL021,2026-06-05,2026-06-07,Service Enquiry,Medium,Phone,Resolved,49,48,No,2
+CASE-0277,CL013,2026-02-10,2026-02-15,Billing Query,Low,Email,Resolved,112,72,No,3
+CASE-0278,CL007,2026-01-15,2026-01-15,Billing Query,Critical,Email,Resolved,6,8,Yes,5
+CASE-0279,CL009,2026-04-21,,Technical Issue,Medium,Email,Open,,48,,
+CASE-0280,CL015,2026-06-11,2026-06-12,Technical Issue,Low,Phone,Resolved,39,72,Yes,5
+CASE-0281,CL002,2026-04-13,2026-04-15,Service Enquiry,Medium,Portal,Resolved,57,48,No,3
+CASE-0282,CL018,2026-04-21,2026-04-23,Account Access,Medium,Email,Resolved,50,48,No,2
+CASE-0283,CL024,2026-04-23,,Account Access,Medium,Portal,Open,,48,,
+CASE-0284,CL001,2026-07-22,2026-07-22,Data Request,High,Portal,Resolved,16,24,Yes,5
+CASE-0285,CL008,2026-05-05,,Implementation Support,Medium,Phone,Open,,48,,
+CASE-0286,CL006,2026-06-14,2026-06-16,Data Request,Medium,Email,Resolved,45,48,Yes,5
+CASE-0287,CL023,2026-02-04,,Implementation Support,Low,Portal,Pending Client,,72,,
+CASE-0288,CL024,2026-04-16,2026-04-18,Data Request,Medium,Chat,Resolved,60,48,No,2
+CASE-0289,CL007,2026-02-09,2026-02-09,Billing Query,High,Portal,Resolved,10,24,Yes,5
+CASE-0290,CL015,2026-04-15,,Data Request,High,Phone,In Progress,,24,,
+CASE-0291,CL022,2026-01-28,2026-01-29,Service Enquiry,High,Chat,Resolved,24,24,Yes,5
+CASE-0292,CL006,2026-06-09,,Account Access,Medium,Phone,In Progress,,48,,
+CASE-0293,CL007,2026-01-12,2026-01-14,Data Request,Medium,Chat,Resolved,60,48,No,3
+CASE-0294,CL001,2026-03-08,2026-03-11,Implementation Support,Medium,Phone,Resolved,75,48,No,2
+CASE-0295,CL024,2026-07-02,,Billing Query,Low,Chat,Open,,72,,
+CASE-0296,CL012,2026-01-20,2026-01-22,Billing Query,Medium,Chat,Resolved,50,48,No,3
+CASE-0297,CL023,2026-03-12,2026-03-12,Service Enquiry,High,Chat,Resolved,8,24,Yes,4
+CASE-0298,CL010,2026-04-15,2026-04-18,Implementation Support,Medium,Chat,Resolved,88,48,No,2
+CASE-0299,CL022,2026-02-11,2026-02-11,Service Enquiry,Medium,Email,Resolved,17,48,Yes,5
+CASE-0300,CL014,2026-04-18,,Implementation Support,Low,Email,In Progress,,72,,
+CASE-0301,CL014,2026-03-18,2026-03-19,Implementation Support,High,Portal,Resolved,33,24,No,2
+CASE-0302,CL011,2026-06-30,2026-07-04,Account Access,Medium,Email,Resolved,93,48,No,3
+CASE-0303,CL021,2026-03-11,2026-03-14,Data Request,Medium,Email,Resolved,76,48,No,2
+CASE-0304,CL003,2026-05-06,2026-05-08,Implementation Support,High,Email,Resolved,60,24,No,2
+CASE-0305,CL018,2026-03-14,2026-03-17,Billing Query,Medium,Chat,Resolved,72,48,No,3
+CASE-0306,CL002,2026-04-17,2026-04-21,Data Request,Low,Chat,Resolved,99,72,No,2
+CASE-0307,CL011,2026-02-12,,Billing Query,Medium,Email,Open,,48,,
+CASE-0308,CL016,2026-05-29,2026-05-29,Implementation Support,Critical,Email,Resolved,14,8,No,3
+CASE-0309,CL018,2026-01-26,2026-01-27,Technical Issue,Medium,Portal,Resolved,28,48,Yes,4
+CASE-0310,CL006,2026-03-06,2026-03-08,Data Request,Medium,Chat,Resolved,63,48,No,3
+CASE-0311,CL005,2026-04-15,2026-04-16,Billing Query,High,Chat,Resolved,24,24,Yes,5
+CASE-0312,CL004,2026-05-08,2026-05-09,Billing Query,High,Chat,Resolved,30,24,No,3
+CASE-0313,CL006,2026-04-05,2026-04-10,Implementation Support,Medium,Chat,Resolved,117,48,No,3
+CASE-0314,CL012,2026-07-29,,Data Request,High,Email,Open,,24,,
+CASE-0315,CL012,2026-03-04,2026-03-07,Technical Issue,Low,Portal,Resolved,65,72,Yes,4
+CASE-0316,CL002,2026-02-15,2026-02-18,Data Request,Medium,Portal,Resolved,84,48,No,3
+CASE-0317,CL014,2026-05-09,,Billing Query,Low,Phone,In Progress,,72,,
+CASE-0318,CL022,2026-05-23,2026-05-28,Implementation Support,Medium,Chat,Resolved,110,48,No,2
+CASE-0319,CL015,2026-02-22,2026-02-23,Technical Issue,High,Chat,Resolved,36,24,No,2
+CASE-0320,CL004,2026-06-17,2026-06-21,Technical Issue,Medium,Chat,Resolved,101,48,No,3
+CASE-0321,CL021,2026-01-26,2026-01-26,Service Enquiry,High,Phone,Resolved,16,24,Yes,5
+CASE-0322,CL012,2026-05-25,2026-05-26,Data Request,High,Portal,Resolved,20,24,Yes,5
+CASE-0323,CL008,2026-05-03,2026-05-05,Billing Query,Medium,Email,Resolved,45,48,Yes,5
+CASE-0324,CL008,2026-01-20,2026-01-26,Implementation Support,Low,Phone,Resolved,141,72,No,3
+CASE-0325,CL005,2026-06-21,2026-06-23,Account Access,Medium,Chat,Resolved,35,48,Yes,4
+CASE-0326,CL004,2026-01-13,2026-01-13,Service Enquiry,Critical,Email,Resolved,6,8,Yes,5
+CASE-0327,CL012,2026-01-30,2026-02-02,Data Request,Medium,Email,Resolved,86,48,No,2
+CASE-0328,CL011,2026-03-08,2026-03-11,Service Enquiry,Low,Phone,Resolved,70,72,Yes,4
+CASE-0329,CL008,2026-01-29,2026-02-04,Technical Issue,Low,Phone,Resolved,131,72,No,3
+CASE-0330,CL001,2026-05-24,2026-05-24,Data Request,Critical,Portal,Resolved,8,8,Yes,4
+CASE-0331,CL020,2026-06-10,2026-06-11,Billing Query,Medium,Portal,Resolved,38,48,Yes,4
+CASE-0332,CL008,2026-05-26,,Account Access,Medium,Email,Pending Client,,48,,
+CASE-0333,CL010,2026-02-01,2026-02-02,Account Access,Low,Chat,Resolved,38,72,Yes,4
+CASE-0334,CL008,2026-03-21,2026-03-23,Data Request,Low,Email,Resolved,61,72,Yes,4
+CASE-0335,CL001,2026-02-05,2026-02-06,Account Access,High,Chat,Resolved,31,24,No,3
+CASE-0336,CL019,2026-05-01,2026-05-03,Data Request,Medium,Portal,Resolved,62,48,No,2
+CASE-0337,CL010,2026-03-15,2026-03-17,Service Enquiry,Low,Email,Resolved,43,72,Yes,4
+CASE-0338,CL004,2026-07-19,2026-07-20,Technical Issue,High,Chat,Resolved,29,24,No,3
+CASE-0339,CL015,2026-05-05,2026-05-07,Billing Query,High,Email,Resolved,40,24,No,3
+CASE-0340,CL021,2026-01-19,2026-01-23,Implementation Support,Medium,Chat,Resolved,96,48,No,3
+CASE-0341,CL014,2026-04-21,2026-04-22,Technical Issue,High,Phone,Resolved,27,24,No,3
+CASE-0342,CL014,2026-02-15,2026-02-17,Billing Query,Medium,Email,Resolved,62,48,No,3
+CASE-0343,CL004,2026-06-21,,Data Request,High,Chat,Pending Client,,24,,
+CASE-0344,CL005,2026-04-02,2026-04-03,Billing Query,High,Portal,Resolved,32,24,No,3
+CASE-0345,CL004,2026-06-28,2026-07-03,Implementation Support,Medium,Email,Resolved,118,48,No,3
+CASE-0346,CL016,2026-07-27,,Service Enquiry,High,Portal,Open,,24,,
+CASE-0347,CL007,2026-03-01,2026-03-01,Account Access,High,Chat,Resolved,8,24,Yes,5
+CASE-0348,CL019,2026-06-01,2026-06-03,Data Request,Medium,Phone,Resolved,56,48,No,2
+CASE-0349,CL020,2026-07-02,2026-07-04,Data Request,Medium,Phone,Resolved,51,48,No,3
+CASE-0350,CL012,2026-02-01,2026-02-03,Data Request,Medium,Phone,Resolved,54,48,No,2
+CASE-0351,CL001,2026-01-25,,Technical Issue,Medium,Portal,Pending Client,,48,,
+CASE-0352,CL017,2026-06-24,2026-06-25,Billing Query,Medium,Portal,Resolved,25,48,Yes,5
+CASE-0353,CL021,2026-05-24,2026-05-27,Technical Issue,Medium,Portal,Resolved,70,48,No,3
+CASE-0354,CL023,2026-05-17,2026-05-21,Technical Issue,High,Portal,Resolved,95,24,No,3
+CASE-0355,CL010,2026-06-05,2026-06-07,Data Request,Medium,Chat,Resolved,44,48,Yes,4
+CASE-0356,CL006,2026-05-31,,Billing Query,Low,Email,Open,,72,,
+CASE-0357,CL021,2026-02-07,,Technical Issue,High,Portal,In Progress,,24,,
+CASE-0358,CL011,2026-01-02,2026-01-03,Account Access,Medium,Phone,Resolved,27,48,Yes,5
+CASE-0359,CL001,2026-04-08,2026-04-09,Billing Query,High,Portal,Resolved,24,24,Yes,5
+CASE-0360,CL002,2026-04-11,2026-04-13,Service Enquiry,Medium,Phone,Resolved,54,48,No,3
+CASE-0361,CL009,2026-02-17,2026-02-21,Billing Query,Low,Chat,Resolved,94,72,No,3
+CASE-0362,CL019,2026-04-26,2026-04-30,Technical Issue,Medium,Chat,Resolved,101,48,No,2
+CASE-0363,CL012,2026-01-05,2026-01-09,Billing Query,Low,Chat,Resolved,103,72,No,3
+CASE-0364,CL024,2026-07-22,,Technical Issue,High,Email,Pending Client,,24,,
+CASE-0365,CL021,2026-05-05,2026-05-09,Technical Issue,Low,Email,Resolved,99,72,No,3
+CASE-0366,CL007,2026-04-10,2026-04-10,Service Enquiry,High,Chat,Resolved,9,24,Yes,5
+CASE-0367,CL001,2026-07-28,,Data Request,High,Email,Open,,24,,
+CASE-0368,CL009,2026-03-09,2026-03-10,Billing Query,High,Chat,Resolved,22,24,Yes,5
+CASE-0369,CL021,2026-02-25,2026-02-27,Account Access,Medium,Phone,Resolved,45,48,Yes,4
+CASE-0370,CL001,2026-04-01,2026-04-02,Billing Query,Low,Chat,Resolved,32,72,Yes,4
+CASE-0371,CL004,2026-02-15,,Billing Query,Medium,Portal,Pending Client,,48,,
+CASE-0372,CL008,2026-06-21,2026-06-30,Technical Issue,Medium,Email,Resolved,232,48,No,2
+CASE-0373,CL019,2026-07-05,,Billing Query,Medium,Chat,Open,,48,,
+CASE-0374,CL022,2026-05-09,2026-05-12,Data Request,Medium,Portal,Resolved,74,48,No,2
+CASE-0375,CL010,2026-06-11,2026-06-13,Data Request,Medium,Portal,Resolved,64,48,No,3
+CASE-0376,CL005,2026-03-11,2026-03-12,Technical Issue,High,Chat,Resolved,16,24,Yes,4
+CASE-0377,CL005,2026-01-14,2026-01-16,Implementation Support,Medium,Portal,Resolved,65,48,No,3
+CASE-0378,CL006,2026-03-17,2026-03-22,Billing Query,Low,Email,Resolved,125,72,No,3
+CASE-0379,CL024,2026-06-26,2026-06-26,Service Enquiry,Critical,Phone,Resolved,3,8,Yes,5
+CASE-0380,CL020,2026-03-30,,Implementation Support,High,Chat,Pending Client,,24,,
+CASE-0381,CL014,2026-01-20,2026-01-23,Implementation Support,Medium,Phone,Resolved,67,48,No,3
+CASE-0382,CL014,2026-06-15,2026-06-16,Service Enquiry,Low,Portal,Resolved,34,72,Yes,5
+CASE-0383,CL010,2026-05-25,2026-05-25,Service Enquiry,High,Portal,Resolved,11,24,Yes,4
+CASE-0384,CL018,2026-07-29,,Data Request,Medium,Chat,Open,,48,,
+CASE-0385,CL008,2026-05-22,2026-05-25,Implementation Support,Medium,Email,Resolved,83,48,No,2
+CASE-0386,CL012,2026-04-14,2026-04-17,Implementation Support,Medium,Email,Resolved,79,48,No,2
+CASE-0387,CL011,2026-07-11,2026-07-13,Technical Issue,Medium,Email,Resolved,65,48,No,3
+CASE-0388,CL002,2026-03-29,2026-03-30,Service Enquiry,High,Chat,Resolved,11,24,Yes,5
+CASE-0389,CL009,2026-05-09,2026-05-10,Account Access,Medium,Portal,Resolved,36,48,Yes,4
+CASE-0390,CL001,2026-03-10,2026-03-13,Implementation Support,Medium,Email,Resolved,64,48,No,3
+CASE-0391,CL023,2026-04-29,2026-05-01,Service Enquiry,Medium,Phone,Resolved,45,48,Yes,4
+CASE-0392,CL010,2026-05-24,2026-05-30,Technical Issue,Low,Chat,Resolved,150,72,No,3
+CASE-0393,CL001,2026-04-01,2026-04-05,Data Request,Low,Portal,Resolved,88,72,No,2
+CASE-0394,CL012,2026-02-28,2026-03-04,Technical Issue,Low,Email,Resolved,89,72,No,2
+CASE-0395,CL015,2026-03-26,2026-03-27,Data Request,High,Phone,Resolved,35,24,No,3
+CASE-0396,CL006,2026-01-24,2026-01-25,Technical Issue,High,Chat,Resolved,41,24,No,3
+CASE-0397,CL006,2026-05-08,2026-05-09,Billing Query,High,Portal,Resolved,31,24,No,2
+CASE-0398,CL023,2026-06-08,2026-06-09,Data Request,Medium,Email,Resolved,29,48,Yes,4
+CASE-0399,CL003,2026-02-07,2026-02-08,Account Access,Critical,Email,Resolved,23,8,No,3
+CASE-0400,CL020,2026-04-21,,Billing Query,High,Portal,In Progress,,24,,
+CASE-0401,CL014,2026-02-06,2026-02-09,Billing Query,Low,Email,Resolved,91,72,No,3
+CASE-0402,CL007,2026-05-15,2026-05-15,Billing Query,High,Email,Resolved,18,24,Yes,4
+CASE-0403,CL021,2026-04-04,2026-04-06,Implementation Support,High,Phone,Resolved,55,24,No,3
+CASE-0404,CL018,2026-01-16,2026-01-19,Billing Query,Low,Email,Resolved,81,72,No,2
+CASE-0405,CL002,2026-04-09,2026-04-15,Implementation Support,Low,Portal,Resolved,151,72,No,3
+CASE-0406,CL010,2026-02-21,2026-02-22,Billing Query,High,Chat,Resolved,35,24,No,3
+CASE-0407,CL007,2026-05-30,2026-06-03,Technical Issue,Low,Chat,Resolved,87,72,No,2
+CASE-0408,CL023,2026-06-01,2026-06-01,Service Enquiry,High,Portal,Resolved,19,24,Yes,4
+CASE-0409,CL011,2026-02-07,2026-02-12,Technical Issue,Low,Email,Resolved,130,72,No,2
+CASE-0410,CL006,2026-04-29,2026-04-30,Billing Query,Medium,Email,Resolved,37,48,Yes,4
+CASE-0411,CL003,2026-07-04,2026-07-04,Account Access,High,Phone,Resolved,11,24,Yes,5
+CASE-0412,CL010,2026-01-31,2026-02-03,Billing Query,Medium,Portal,Resolved,79,48,No,3
+CASE-0413,CL015,2026-06-12,2026-06-14,Data Request,Medium,Portal,Resolved,41,48,Yes,5
+CASE-0414,CL005,2026-06-02,,Data Request,High,Portal,Pending Client,,24,,
+CASE-0415,CL005,2026-07-05,,Implementation Support,Low,Email,In Progress,,72,,
+CASE-0416,CL014,2026-01-22,,Service Enquiry,High,Phone,In Progress,,24,,
+CASE-0417,CL008,2026-07-27,,Billing Query,Medium,Phone,Open,,48,,
+CASE-0418,CL017,2026-07-08,2026-07-08,Service Enquiry,Medium,Email,Resolved,17,48,Yes,5
+CASE-0419,CL010,2026-07-06,2026-07-08,Account Access,Medium,Email,Resolved,48,48,Yes,4
+CASE-0420,CL014,2026-02-22,2026-02-22,Billing Query,High,Email,Resolved,13,24,Yes,5
+CASE-0421,CL011,2026-07-31,,Account Access,Medium,Email,In Progress,,48,,
+CASE-0422,CL016,2026-02-12,2026-02-13,Service Enquiry,Medium,Phone,Resolved,32,48,Yes,4
+CASE-0423,CL009,2026-06-28,2026-06-29,Billing Query,Medium,Portal,Resolved,21,48,Yes,4
+CASE-0424,CL018,2026-01-17,2026-01-22,Data Request,Low,Portal,Resolved,114,72,No,3
+CASE-0425,CL023,2026-01-01,2026-01-07,Implementation Support,Low,Email,Resolved,135,72,No,3
+CASE-0426,CL013,2026-06-12,,Data Request,Medium,Email,In Progress,,48,,
+CASE-0427,CL009,2026-07-15,2026-07-18,Data Request,Low,Email,Resolved,76,72,No,3
+CASE-0428,CL024,2026-02-11,2026-02-11,Service Enquiry,Critical,Portal,Resolved,9,8,No,2
+CASE-0429,CL020,2026-03-11,2026-03-12,Technical Issue,Medium,Email,Resolved,34,48,Yes,4
+CASE-0430,CL003,2026-05-02,2026-05-04,Implementation Support,Medium,Chat,Resolved,39,48,Yes,5
+CASE-0431,CL004,2026-01-26,2026-01-28,Billing Query,Medium,Email,Resolved,43,48,Yes,5
+CASE-0432,CL007,2026-02-13,2026-02-14,Billing Query,Medium,Chat,Resolved,34,48,Yes,5
+CASE-0433,CL019,2026-07-10,2026-07-13,Billing Query,Medium,Email,Resolved,74,48,No,3
+CASE-0434,CL020,2026-05-04,2026-05-07,Billing Query,Medium,Email,Resolved,76,48,No,3
+CASE-0435,CL021,2026-06-29,2026-07-02,Data Request,Medium,Chat,Resolved,71,48,No,3
+CASE-0436,CL013,2026-05-24,2026-05-25,Billing Query,High,Phone,Resolved,14,24,Yes,4
+CASE-0437,CL017,2026-04-18,2026-04-19,Account Access,Medium,Email,Resolved,27,48,Yes,4
+CASE-0438,CL015,2026-06-08,2026-06-10,Data Request,Low,Email,Resolved,50,72,Yes,5
+CASE-0439,CL023,2026-04-23,,Service Enquiry,Low,Portal,In Progress,,72,,
+CASE-0440,CL016,2026-07-10,2026-07-12,Technical Issue,Medium,Portal,Resolved,39,48,Yes,5
+CASE-0441,CL002,2026-06-20,2026-06-21,Billing Query,High,Chat,Resolved,31,24,No,2
+CASE-0442,CL021,2026-06-19,2026-06-20,Billing Query,Low,Phone,Resolved,46,72,Yes,4
+CASE-0443,CL002,2026-06-28,,Billing Query,Low,Email,Pending Client,,72,,
+CASE-0444,CL004,2026-07-31,,Billing Query,Low,Portal,In Progress,,72,,
+CASE-0445,CL009,2026-04-26,2026-04-28,Billing Query,Medium,Portal,Resolved,49,48,No,3
+CASE-0446,CL014,2026-06-03,2026-06-04,Billing Query,Low,Chat,Resolved,32,72,Yes,5
+CASE-0447,CL003,2026-03-28,,Data Request,Low,Chat,In Progress,,72,,
+CASE-0448,CL018,2026-03-26,2026-03-29,Data Request,Low,Chat,Resolved,66,72,Yes,5
+CASE-0449,CL024,2026-01-04,2026-01-05,Implementation Support,High,Portal,Resolved,24,24,Yes,4
+CASE-0450,CL004,2026-04-15,2026-04-21,Implementation Support,Low,Portal,Resolved,152,72,No,3
+CASE-0451,CL003,2026-05-29,2026-05-31,Technical Issue,Medium,Phone,Resolved,64,48,No,3
+CASE-0452,CL015,2026-06-12,,Implementation Support,Medium,Email,In Progress,,48,,
+CASE-0453,CL023,2026-03-04,2026-03-05,Billing Query,High,Email,Resolved,36,24,No,3
+CASE-0454,CL002,2026-03-26,2026-04-01,Billing Query,Medium,Email,Resolved,143,48,No,3
+CASE-0455,CL005,2026-01-21,2026-01-22,Technical Issue,Medium,Portal,Resolved,31,48,Yes,4
+CASE-0456,CL015,2026-01-07,2026-01-08,Technical Issue,High,Portal,Resolved,38,24,No,2
+CASE-0457,CL022,2026-05-12,2026-05-16,Billing Query,Low,Portal,Resolved,98,72,No,3
+CASE-0458,CL001,2026-04-29,,Service Enquiry,Medium,Email,In Progress,,48,,
+CASE-0459,CL001,2026-06-05,,Billing Query,Medium,Phone,In Progress,,48,,
+CASE-0460,CL007,2026-02-11,2026-02-13,Account Access,High,Phone,Resolved,44,24,No,2
+CASE-0461,CL018,2026-02-21,2026-02-22,Implementation Support,High,Portal,Resolved,22,24,Yes,5
+CASE-0462,CL019,2026-03-24,,Account Access,High,Chat,Pending Client,,24,,
+CASE-0463,CL018,2026-04-22,2026-04-22,Account Access,Medium,Email,Resolved,17,48,Yes,4
+CASE-0464,CL017,2026-03-16,2026-03-18,Implementation Support,High,Email,Resolved,48,24,No,3
+CASE-0465,CL020,2026-02-01,2026-02-03,Technical Issue,High,Chat,Resolved,48,24,No,3
+CASE-0466,CL021,2026-03-24,2026-03-27,Billing Query,Medium,Portal,Resolved,57,48,No,2
+CASE-0467,CL020,2026-01-19,2026-01-22,Technical Issue,Medium,Phone,Resolved,70,48,No,3
+CASE-0468,CL014,2026-06-22,,Data Request,Medium,Phone,In Progress,,48,,
+CASE-0469,CL023,2026-05-23,2026-05-29,Implementation Support,Low,Phone,Resolved,161,72,No,3
+CASE-0470,CL001,2026-01-12,,Service Enquiry,Medium,Chat,In Progress,,48,,
+CASE-0471,CL009,2026-01-18,2026-01-21,Implementation Support,Medium,Portal,Resolved,72,48,No,3
+CASE-0472,CL010,2026-07-11,2026-07-12,Data Request,Medium,Chat,Resolved,35,48,Yes,5
+CASE-0473,CL011,2026-05-12,2026-05-16,Technical Issue,Medium,Phone,Resolved,99,48,No,3
+CASE-0474,CL003,2026-02-02,2026-02-03,Billing Query,Medium,Phone,Resolved,44,48,Yes,4
+CASE-0475,CL010,2026-07-12,2026-07-16,Implementation Support,Medium,Phone,Resolved,92,48,No,3
+CASE-0476,CL019,2026-06-15,2026-06-16,Implementation Support,High,Phone,Resolved,18,24,Yes,4
+CASE-0477,CL003,2026-05-19,2026-05-29,Technical Issue,Medium,Chat,Resolved,241,48,No,3
+CASE-0478,CL012,2026-05-23,2026-05-29,Technical Issue,Low,Portal,Resolved,142,72,No,3
+CASE-0479,CL021,2026-07-23,2026-07-26,Service Enquiry,Low,Email,Resolved,79,72,No,3
+CASE-0480,CL015,2026-06-14,2026-06-14,Data Request,High,Email,Resolved,21,24,Yes,4
+CASE-0481,CL018,2026-02-12,2026-02-14,Service Enquiry,Low,Portal,Resolved,61,72,Yes,4
+CASE-0482,CL006,2026-05-22,2026-05-30,Implementation Support,Low,Email,Resolved,183,72,No,2
+CASE-0483,CL006,2026-06-26,2026-06-30,Billing Query,Low,Email,Resolved,94,72,No,2
+CASE-0484,CL004,2026-06-14,2026-06-16,Service Enquiry,Medium,Chat,Resolved,50,48,No,3
+CASE-0485,CL016,2026-04-01,2026-04-02,Service Enquiry,Medium,Email,Resolved,23,48,Yes,4
+CASE-0486,CL011,2026-05-02,,Data Request,Low,Email,Pending Client,,72,,
+CASE-0487,CL010,2026-04-28,2026-04-28,Implementation Support,High,Portal,Resolved,17,24,Yes,4
+CASE-0488,CL007,2026-01-21,2026-01-23,Implementation Support,High,Phone,Resolved,54,24,No,3
+CASE-0489,CL012,2026-02-09,2026-02-11,Technical Issue,High,Phone,Resolved,44,24,No,3
+CASE-0490,CL024,2026-03-20,2026-03-21,Billing Query,High,Phone,Resolved,29,24,No,2
+CASE-0491,CL018,2026-04-17,2026-04-19,Account Access,Low,Email,Resolved,49,72,Yes,5
+CASE-0492,CL001,2026-05-22,2026-05-22,Billing Query,Critical,Phone,Resolved,7,8,Yes,4
+CASE-0493,CL008,2026-04-30,2026-05-03,Billing Query,Low,Email,Resolved,64,72,Yes,5
+CASE-0494,CL003,2026-07-26,,Implementation Support,Low,Phone,Open,,72,,
+CASE-0495,CL024,2026-03-20,2026-03-22,Service Enquiry,Medium,Email,Resolved,46,48,Yes,4
+CASE-0496,CL001,2026-07-11,2026-07-13,Technical Issue,High,Chat,Resolved,55,24,No,3
+CASE-0497,CL006,2026-07-18,2026-07-21,Data Request,Medium,Email,Resolved,84,48,No,3
+CASE-0498,CL009,2026-04-14,2026-04-17,Technical Issue,Medium,Phone,Resolved,70,48,No,3
+CASE-0499,CL014,2026-03-30,2026-03-30,Billing Query,High,Chat,Resolved,15,24,Yes,5
+CASE-0500,CL017,2026-06-28,2026-06-28,Billing Query,Critical,Email,Resolved,8,8,Yes,4
+CASE-0501,CL016,2026-05-01,2026-05-04,Billing Query,Medium,Email,Resolved,73,48,No,3
+CASE-0502,CL012,2026-03-06,2026-03-08,Data Request,Medium,Phone,Resolved,54,48,No,3
+CASE-0503,CL022,2026-03-27,2026-04-02,Data Request,Medium,Phone,Resolved,143,48,No,2
+CASE-0504,CL011,2026-01-05,2026-01-06,Billing Query,High,Chat,Resolved,38,24,No,3
+CASE-0505,CL003,2026-05-21,,Data Request,High,Email,Pending Client,,24,,
+CASE-0506,CL020,2026-05-04,2026-05-05,Billing Query,Medium,Portal,Resolved,35,48,Yes,5
+CASE-0507,CL009,2026-01-10,2026-01-10,Implementation Support,High,Email,Resolved,19,24,Yes,4
+CASE-0508,CL003,2026-02-21,2026-02-22,Technical Issue,Medium,Portal,Resolved,27,48,Yes,5
+CASE-0509,CL012,2026-04-18,2026-04-20,Implementation Support,Medium,Phone,Resolved,54,48,No,3
+CASE-0510,CL012,2026-03-19,2026-03-22,Service Enquiry,Low,Portal,Resolved,63,72,Yes,4
+CASE-0511,CL012,2026-02-23,2026-02-24,Account Access,Medium,Phone,Resolved,17,48,Yes,5
+CASE-0512,CL011,2026-05-21,2026-05-24,Billing Query,Medium,Email,Resolved,63,48,No,3
+CASE-0513,CL023,2026-04-25,2026-04-27,Implementation Support,Low,Portal,Resolved,49,72,Yes,4
+CASE-0514,CL013,2026-01-26,2026-01-26,Billing Query,Medium,Portal,Resolved,19,48,Yes,4
+CASE-0515,CL016,2026-05-17,2026-05-18,Billing Query,High,Portal,Resolved,18,24,Yes,5
+CASE-0516,CL016,2026-02-21,2026-02-23,Billing Query,Medium,Email,Resolved,58,48,No,3
+CASE-0517,CL008,2026-02-21,2026-02-23,Service Enquiry,Low,Chat,Resolved,51,72,Yes,4
+CASE-0518,CL015,2026-05-15,2026-05-22,Implementation Support,Medium,Phone,Resolved,182,48,No,2
+CASE-0519,CL012,2026-06-25,,Service Enquiry,High,Chat,Pending Client,,24,,
+CASE-0520,CL011,2026-07-27,,Account Access,Low,Phone,Pending Client,,72,,
